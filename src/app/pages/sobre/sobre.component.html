@@ -1,0 +1,167 @@
+<div class="hero-content">
+  <div class="hero-grid">
+
+    <!-- ESQUERDA -->
+    <div class="hero-left">
+
+      <p class="hero-subtitle animate-slide-in-left" [style.animation-delay.ms]="100">
+        Oi, eu sou
+      </p>
+
+      <h1 class="hero-title animate-slide-in-left" [style.animation-delay.ms]="200">
+        Vinicius <span>Souza</span>
+      </h1>
+
+      <h2 class="hero-role animate-slide-in-left" [style.animation-delay.ms]="300">
+        Desenvolvedor • Infra • Cybersecurity
+      </h2>
+
+      <button class="hero-button animate-slide-in-left" [style.animation-delay.ms]="400">
+        Ver LinkedIn
+      </button>
+
+    </div>
+
+    <!-- DIREITA -->
+    <div class="hero-visual animate-slide-in-right" [style.animation-delay.ms]="300">
+      <div class="photo-glow"></div>
+
+      <div class="portrait-frame">
+        <span class="frame-corner frame-top-left"></span>
+        <span class="frame-corner frame-top-right"></span>
+        <span class="frame-corner frame-bottom-left"></span>
+        <span class="frame-corner frame-bottom-right"></span>
+
+        <img src="/assets/eu.png" alt="Profile" />
+
+        <div class="status-bar">
+          <span class="status-prefix">Status:</span>
+          <span class="status-value">Online</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div><div class="home-page">
+  <section class="hero-section">
+    <div class="hero-background hero-background-image"></div>
+    <div class="hero-background hero-background-overlay"></div>
+    <div class="hero-background hero-background-sidefade"></div>
+
+    <div class="hero-content">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="player-tag animate-slide-in-left" [style.animation-delay.ms]="100">
+            <span class="bullet"></span>
+            <span>Player Profile</span>
+          </div>
+
+          <h1 class="hero-title animate-slide-in-left" [style.animation-delay.ms]="250">
+            Sobre <span>Mim</span>
+          </h1>
+
+          <div class="fire-line fire-line-short animate-slide-in-left animate-fire-flicker" [style.animation-delay.ms]="400"></div>
+
+          <p class="hero-description animate-slide-in-left" [style.animation-delay.ms]="500">
+            Engenheiro de Software em formacao. Infraestrutura por instinto,
+            codigo por paixao.
+          </p>
+
+          <div class="stat-badges">
+            <article class="stat-badge animate-slide-in-left" *ngFor="let badge of statBadges" [style.animation-delay.ms]="badge.delay">
+              <strong>{{ badge.value }}</strong>
+              <span>{{ badge.label }}</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual animate-slide-in-right" [style.animation-delay.ms]="300">
+          <div class="photo-glow"></div>
+          <div class="portrait-frame">
+            <span class="frame-corner frame-top-left"></span>
+            <span class="frame-corner frame-top-right"></span>
+            <span class="frame-corner frame-bottom-left"></span>
+            <span class="frame-corner frame-bottom-right"></span>
+
+            <img src="/assets/eu.png" alt="Profile" />
+
+            <div class="status-bar">
+              <span class="status-prefix">Status:</span>
+              <span class="status-value">Online</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <div class="section-heading">
+      <div class="section-line-fixed"></div>
+      <span class="section-label">Background</span>
+      <div class="fire-line"></div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-copy animate-slide-in-up" [style.animation-delay.ms]="200">
+        <p>
+          Sou estudante de <span>Engenharia de Software</span> e atuo na linha
+          de frente da infraestrutura, enfrentando desafios reais com redes,
+          switches e suporte a sistemas.
+        </p>
+        <p>
+          No modo <span class="accent-blue">desenvolvimento</span>, construo e
+          refatoro aplicacoes usando Angular, Java e Spring Boot, sempre
+          buscando performance e eficiencia.
+        </p>
+      </div>
+
+      <div class="class-card animate-slide-in-up" [style.animation-delay.ms]="400">
+        <span class="section-label section-label-blue">// Classe do Personagem</span>
+        <div class="class-list">
+          <div class="class-item" *ngFor="let item of classes">
+            <span class="diamond" [class.diamond-red]="item.tone === 'red'" [class.diamond-blue]="item.tone === 'blue'"></span>
+            <span>{{ item.label }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <div class="section-heading">
+      <div class="section-line-fixed"></div>
+      <span class="section-label">Habilidades</span>
+      <div class="fire-line"></div>
+    </div>
+
+    <div class="skills-showcase">
+      <article class="showcase-card animate-slide-in-up" *ngFor="let skill of skills" [style.animation-delay.ms]="skill.delay">
+        <div class="showcase-icon">
+          <svg *ngIf="skill.icon === 'network'" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 4a3 3 0 1 1 0 6a3 3 0 0 1 0-6Zm-7 10a2.5 2.5 0 1 1 0 5a2.5 2.5 0 0 1 0-5Zm14 0a2.5 2.5 0 1 1 0 5a2.5 2.5 0 0 1 0-5Zm-9.5 1.5h5M7 15.5h1.5M15.5 15.5H17M12 10v3.5" />
+          </svg>
+          <svg *ngIf="skill.icon === 'server'" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 5.5h16v5H4zM4 13.5h16v5H4zM7 8h.01M7 16h.01M10 8h4M10 16h4" />
+          </svg>
+          <svg *ngIf="skill.icon === 'code'" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m9 8l-4 4l4 4M15 8l4 4l-4 4M13.5 5L10.5 19" />
+          </svg>
+          <svg *ngIf="skill.icon === 'cpu'" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3M7 5h10v14H7z" />
+          </svg>
+          <svg *ngIf="skill.icon === 'shield'" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3l7 3v5c0 4.5-2.7 8.2-7 10c-4.3-1.8-7-5.5-7-10V6l7-3Z" />
+          </svg>
+          <svg *ngIf="skill.icon === 'terminal'" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m5 7l4 5l-4 5M11 17h8M4 4h16v16H4z" />
+          </svg>
+        </div>
+        <h3>{{ skill.title }}</h3>
+        <p>{{ skill.description }}</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="fire-line fire-line-footer"></div>
+</div>
